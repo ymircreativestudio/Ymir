@@ -1,6 +1,7 @@
 const canvas = document.querySelector("#smoke-canvas");
 const ctx = canvas.getContext("2d");
 const quoteForm = document.querySelector(".quote-form");
+const successMessage = document.querySelector("#briefing-enviado");
 const particles = [];
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -116,4 +117,11 @@ if (quoteForm) {
       alert("Troque o e-mail temporário pelo e-mail real da YMIR antes de publicar o formulário.");
     }
   });
+}
+
+if (successMessage) {
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("enviado") === "1") {
+    successMessage.hidden = false;
+  }
 }

@@ -297,6 +297,19 @@ main,
   font-size: 1.05rem;
 }
 
+.quote-copy .success-message {
+  max-width: 520px;
+  margin-top: 1.25rem;
+  padding: 0.95rem 1rem;
+  color: #ffffff;
+  border: 1px solid rgba(37, 211, 102, 0.42);
+  border-radius: 8px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.12), transparent 42%),
+    rgba(37, 211, 102, 0.14);
+  box-shadow: 0 0 30px rgba(37, 211, 102, 0.12);
+}
+
 .service-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));

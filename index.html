@@ -186,6 +186,9 @@
             Preencha o briefing e a YMIR recebe as informações para responder
             com prazo, valores e próximos passos.
           </p>
+          <p class="success-message" id="briefing-enviado" hidden>
+            Briefing enviado com sucesso. Em breve a YMIR entra em contato.
+          </p>
           <div class="contact-note">
             <strong>Contato direto</strong>
             <span>Ymir.creative.studio@gmail.com</span>
@@ -221,6 +224,11 @@
           <input type="hidden" name="_subject" value="Novo orçamento pelo site da YMIR" />
           <input type="hidden" name="_captcha" value="false" />
           <input type="hidden" name="_template" value="table" />
+          <input
+            type="hidden"
+            name="_next"
+            value="https://ymircreativestudio.github.io/Ymir/?enviado=1#orcamento"
+          />
 
           <label>
             Nome
@@ -261,10 +269,6 @@
           </label>
 
           <button class="button primary full" type="submit">Enviar briefing</button>
-          <p class="form-help">
-            No primeiro envio publicado, confirme a ativação do FormSubmit no
-            e-mail da YMIR para liberar o recebimento dos briefings.
-          </p>
         </form>
       </section>
     </main>
